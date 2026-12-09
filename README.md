@@ -7,10 +7,9 @@ Software engineer and full stack developer based in Heraklion, Crete. I build we
 ## Selected work
 
 - **[Apodix](https://github.com/NikosLefakis/apodix)** — checks that the tests behind an AI agent's acceptance criteria would actually catch a break. Python, pytest, mutation testing.
-- **[GLOSSA Online](https://github.com/NikosLefakis/pseudocode-gr)** — browser IDE and interpreter for the Greek exam pseudocode. React, FastAPI, custom parser.
 - **[FormaRep](https://formarep.site)** — fitness tracking app with AI coaching and a Pro tier. Next.js, Prisma, Stripe.
 - **[Docveo](https://docveo-beige.vercel.app)** — chat with your PDFs. RAG with Supabase pgvector.
-- **[My Coffee](https://github.com/NikosLefakis/mycoffee-test-eshop)** — demo e-shop on Next.js 16 and Postgres.
+  
 
 ## Stack
 
