@@ -1,6 +1,6 @@
 name: Profile assets
 
-# Regenerates the snake animation and the stats cards shown in README.md.
+# Regenerates the snake animation shown in README.md.
 on:
   schedule:
     - cron: "0 3 * * *"
@@ -26,17 +26,3 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  summary-cards:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          # A personal access token in SUMMARY_GITHUB_TOKEN would also count private contributions.
-          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
-          TIME_ZONE: Europe/Athens
-          THEME: tokyonight
-          ANIMATION: rise

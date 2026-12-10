@@ -70,19 +70,6 @@ flowchart LR
 
 </details>
 
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" alt="Most commit language" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=NikosLefakis&theme=tokyonight&hide_border=true&border_radius=8" width="70%" alt="GitHub streak" />
-</p>
-
 ## 🐍 Contributions
 
 <picture>
