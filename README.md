@@ -10,6 +10,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-nikoslefakis.vercel.app-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white)](https://nikoslefakis.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nikoslefakis-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikoslefakis/)
 [![X](https://img.shields.io/badge/X-@N1ckosL90510-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/N1ckosL90510)
 <img src="https://komarev.com/ghpvc/?username=NikosLefakis&style=for-the-badge&color=bb9af7&label=Profile+views" alt="Profile views" />
 
@@ -106,7 +107,7 @@ University coursework, beyond the web:
 
 <div align="center">
 
-**Have a project in mind?** Reach me through my [portfolio](https://nikoslefakis.vercel.app).
+**Have a project in mind?** Message me on [LinkedIn](https://www.linkedin.com/in/nikoslefakis/) or reach me through my [portfolio](https://nikoslefakis.vercel.app).
 
 </div>
 
